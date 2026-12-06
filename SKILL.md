@@ -19,7 +19,7 @@ Image and clip prompt templates: `references/prompt_template.md`.
 Fixes that YouTube Studio's Ask Studio gave after the first story (build them in every time):
 - 28–34 s. The 44 s version lost viewers at about 0:20.
 - Stakes in the first frame and the first line. Who, where and the problem are done by about 8 s.
-- End on the payoff plus one series line ("Aise hi Bharat ke asli heroes ki kahaniyan ke liye follow karo."), and make the last shot match the first so it loops.
+- End on the emotional punchline and make the last shot match the first so it loops. No "follow karo" outro (see the update below).
 - Title: the question plus one emoji, at most two hashtags. Put the rest in the description.
 
 ## 1. Pick the story
@@ -37,7 +37,7 @@ Beat sheet, 70–85 spoken words:
 | 8–11 | Hero line | Under 6 words, said on camera (Flow dialogue clip). |
 | 11–19 | Struggle | People laughed; he kept going every day. |
 | 19–26 | Payoff | The number. |
-| 26–32 | Answer + series | Answer the title in one line, then the series line. Last shot matches the first. |
+| 24–28 | Punchline | Answer the title in one emotional line that flows back into the first line. Last shot matches the first. |
 
 The kit has: story in one line, fact check with sources, title, script table, narration in Devanagari (write English and number words the way they are spoken), the hero line, a character sheet prompt, 5 start stills, 5 Flow clip prompts, captions and the upload pack. Copy the shape of `examples/010-jungle-wala-ladka/episode.md`.
 
@@ -75,3 +75,12 @@ Run `python scripts/edit_story.py <episode folder>` (needs ffmpeg and numpy). It
 - Description: two lines with searchable names and places, then "Agla asli hero tum batao 👇", then 3–5 hashtags. No "like and subscribe".
 - Pinned comment: an easy one-line question ("Tumhare gaon ka asli hero kaun hai?").
 - Altered or synthetic content: No for 2D cartoon. Not made for kids. Publish 6:00–8:30 PM IST.
+
+## Ask Studio update (2026-12-06 night): why growth stops at 700-4,500 views
+- Stayed to watch is 55-58%; Shorts that break out keep 70%+. Average viewed 55-68%. 0 shares, almost 0 comments.
+- Titles must be Hinglish like the narration. English titles over Hindi audio lowered stayed-to-watch.
+- First frame shows the result or the contrast, and the first line is the full question with the number (e.g. "Ek 16 saal ke ladke ne akela 1,360 acre ka jungle kaise uga diya?"). A one-word title card like "ALONE" is too vague.
+- Length 25-30 s. Cut the pauses between sentences so a new visual or beat lands every 2 seconds.
+- No "follow karo" outro: viewers swipe away when they hear it. End on the emotional punchline so it loops into the first line. (This replaces the earlier "series line" advice.)
+- Pinned comment and closing question: something answerable in 2 seconds (Haan ya Naa, one word), not "agla kissa tum batao".
+- Description: 2-3 sentences with the searchable names and places ("Jadav Payeng story in Hindi").
