@@ -1,0 +1,39 @@
+{
+ "dur": 34.5,
+ "lift": 25.1,
+ "nar": "narration_gap.mp3",
+ "seg": [
+  ["clip1.mp4", 0.0, 1.5, 2.4, 0.35],
+  ["clip1.mp4", 1.7, 3.9, 2.3, 0.35],
+  ["clip1.mp4", 4.4, 6.8, 2.4, 0.35],
+  ["clip1.mp4", 6.8, 7.9, 2.0, 0.35],
+  ["clip4.mp4", 0.2, 2.4, 2.9, 0.2],
+  ["clip4.mp4", 3.4, 6.0, 2.6, 1.0],
+  ["clip2.mp4", 2.4, 4.6, 2.2, 0.35],
+  ["clip2.mp4", 0.0, 1.55, 2.3, 0.35, "crop=iw:ih*0.86:0:ih*0.14"],
+  ["clip2.mp4", 4.8, 7.2, 2.4, 0.35],
+  ["clip3.mp4", 2.4, 4.6, 2.2, 0.35],
+  ["clip3.mp4", 4.8, 6.2, 1.4, 0.35],
+  ["clip3.mp4", 0.0, 1.5, 2.4, 0.4],
+  ["still5.png", 0, 0, 3.0, 0],
+  ["clip3.mp4", 6.2, 7.9, 1.7, 0.35],
+  ["clip1.mp4", 0.0, 1.5, 2.3, 0.35]
+ ],
+ "phrases": [
+  [0.0, 4.14, "Ek ladka, ek baans ka paudha... aur saamne sirf ret."],
+  [4.71, 6.24, "Assam, 1979."],
+  [7.02, 10.01, "Majuli ki sooni ret pe garmi se saanp mar rahe the."],
+  [10.53, 11.78, "Na ped, na chhaanv."],
+  [12.3, 14.6, "Main yahan jungle ugaunga."],
+  [14.94, 15.48, "Log hanse."],
+  [16.15, 18.82, "Par 16 saal ka Jadav roz paudhe lagata,"],
+  [19.17, 20.48, "nadi se paani dho ke laata."],
+  [21.15, 24.54, "40 saal baad wahan 550 hectare ka jungle hai."],
+  [25.12, 27.89, "Haathi, hiran, gainde... sab laut aaye."],
+  [28.44, 30.48, "Ek ladke ne ret ko jungle bana diya."],
+  [31.21, 34.17, "Aise hi Bharat ke asli heroes ki kahaniyan ke liye follow karo."]
+ ],
+ "key": ["LADKA", "RET", "1979", "JUNGLE", "HANSE", "550", "HAATHI", "HEROES"],
+ "title": "AKELA LADKA, POORA JUNGLE?",
+ "end": "Agla asli hero tum batao"
+}
