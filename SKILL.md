@@ -19,7 +19,7 @@ Image and clip prompt templates: `references/prompt_template.md`.
 Fixes that YouTube Studio's Ask Studio gave after the first story (build them in every time):
 - 28–34 s. The 44 s version lost viewers at about 0:20.
 - Stakes in the first frame and the first line. Who, where and the problem are done by about 8 s.
-- End on the emotional punchline and make the last shot match the first so it loops. No "follow karo" outro (see the update below).
+- End on a question that loops back to the opening hook and make the last shot match the first. No "follow karo" outro (see the update below).
 - Title: the question plus one emoji, at most two hashtags. Put the rest in the description.
 
 ## 1. Pick the story
@@ -37,7 +37,7 @@ Beat sheet, 70–85 spoken words:
 | 8–11 | Hero line | Under 6 words, said on camera (Flow dialogue clip). |
 | 11–19 | Struggle | People laughed; he kept going every day. |
 | 19–26 | Payoff | The number. |
-| 24–28 | Punchline | Answer the title in one emotional line that flows back into the first line. Last shot matches the first. |
+| 24–28 | Loop question | One emotional line, then a direct question that leads back into the opening hook. Last shot matches the first. |
 
 The kit has: story in one line, fact check with sources, title, script table, narration in Devanagari (write English and number words the way they are spoken), the hero line, a character sheet prompt, 5 start stills, 5 Flow clip prompts, captions and the upload pack. Copy the shape of `examples/010-jungle-wala-ladka/episode.md`.
 
@@ -81,6 +81,14 @@ Run `python scripts/edit_story.py <episode folder>` (needs ffmpeg and numpy). It
 - Titles must be Hinglish like the narration. English titles over Hindi audio lowered stayed-to-watch.
 - First frame shows the result or the contrast, and the first line is the full question with the number (e.g. "Ek 16 saal ke ladke ne akela 1,360 acre ka jungle kaise uga diya?"). A one-word title card like "ALONE" is too vague.
 - Length 25-30 s. Cut the pauses between sentences so a new visual or beat lands every 2 seconds.
-- No "follow karo" outro: viewers swipe away when they hear it. End on the emotional punchline so it loops into the first line. (This replaces the earlier "series line" advice.)
+- No "follow karo" outro: viewers swipe away when they hear it. End on a question that loops into the first line (see the 2026-12-08 update). (This replaces the earlier "series line" advice.)
 - Pinned comment and closing question: something answerable in 2 seconds (Haan ya Naa, one word), not "agla kissa tum batao".
 - Description: 2-3 sentences with the searchable names and places ("Jadav Payeng story in Hindi").
+
+## Ask Studio update (2026-12-08): Thimmakka and Chola Navy
+Chola Navy kept 79% average viewed but only 46% stayed to watch: half the viewers swiped in the first 2 seconds. Thimmakka started at 69% stayed to watch but 58% average viewed. Fixes, compared with Talwar (3.1K) and Dak Chowki (1.6K):
+- First line and first caption carry a big number or contrast ("1000 saal pehle 3000 km samundar kaise paar kiya?", "50 din ka safar 5 din mein?"), never a general "bina GPS kaise?".
+- The first 2 seconds show the most action-packed shot (sparks flying, a runner sprinting, ships in waves). Never a still portrait or a "wait" caption such as "INTEZAAR KARO!".
+- End on a direct question that loops back to the opening hook ("Toh... ab batao, 385 ped kisne paale?"), said in the narration, not only shown as a caption. This replaces "end on the emotional punchline": a statement ending cut rewatches short.
+- Ask Studio also said to keep a realistic style. The channel's numbers disagree for hero stories (Dashrath 4.7K and Jadav 2.2K are 2D), so keep 2D for Asli Hero and check again when there is more data.
+- One Short per day: two on one day split the feed testing, and one of them stalls.
