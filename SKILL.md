@@ -92,3 +92,13 @@ Chola Navy kept 79% average viewed but only 46% stayed to watch: half the viewer
 - End on a direct question that loops back to the opening hook ("Toh... ab batao, 385 ped kisne paale?"), said in the narration, not only shown as a caption. This replaces "end on the emotional punchline": a statement ending cut rewatches short.
 - Ask Studio also said to keep a realistic style. The channel's numbers disagree for hero stories (Dashrath 4.7K and Jadav 2.2K are 2D), so keep 2D for Asli Hero and check again when there is more data.
 - One Short per day: two on one day split the feed testing, and one of them stalls.
+
+## Viral checklist (2026-12-10)
+Full guide: `references/viral_checklist.md` (the full step-by-step guide and a master prompt). No Short is guaranteed to go viral; these rules raise the odds on every one.
+- **Pick the story by score.** Write 5 candidates and score each 1–10 on: mass curiosity, mute test (first shot exciting with no sound), "ye pata tha?" (would a parent forward it on WhatsApp), comment debate, and timing (ties to what India is talking about this week). Make only one that scores 40+/50. Search YouTube for Hindi Shorts on it first: 1M+ views on others means proven demand.
+- **Targets to check in Studio at 1 h, 6 h and 24 h:** stayed to watch 75%+, average viewed 70%+, shares and 20+ comments in the first hour. Low stayed-to-watch means a weak first 2 s; low average viewed means the middle drags; low shares means no repeatable "ye sach mein hua tha" line; low comments means the closing question isn't two-sided.
+- **One share line.** One sentence a 12-year-old could repeat to a friend, placed right before the loop question.
+- **India angle.** Pride in Indian grit and ingenuity is why people share, but keep every number true and sourced. No religious, caste or political flashpoints.
+- **First hour.** Reply to every comment with a question back. Share to your own WhatsApp status. Cross-post natively to Instagram and Facebook Reels the same day. Don't delete and re-upload a slow Short.
+- **If one takes off,** make 2–3 follow-ups on the same theme within 48 hours, still one Short a day.
+- **Pre-upload pass/fail:** action shot at 0 s, number or contrast in the first line, 25–30 s, a new beat every 2 s, one share line, loop question said in the narration, no outro, facts sourced, Hinglish title under 60 characters.
